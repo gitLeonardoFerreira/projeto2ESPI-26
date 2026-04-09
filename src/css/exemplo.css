@@ -1,0 +1,49 @@
+/* SELETOR UNIVERSAL (*) */
+*{
+   /* margin:10px 20px; -10px(esquerda/direita) 20px -(no topo/baixo) */
+   /* margin:10px 10px 10p;20px; -10px; (topo,direita,baixo,esquerda) */
+    margin:0;  /*remove os epaços externos*/
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    background:transparent;
+}
+#container{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    padding:10px;
+}
+#conteudo-principal{
+    display:flex;
+    flex-direction:row;
+    gap: 20px;
+    width: 100%;
+}
+header{
+    background:goldenrod;
+    text-align:center;
+    padding:20px;
+}
+.conteudo{
+    background:purple;
+    color:white;
+    text-align:center;
+    padding:100px;
+}
+.conteudo article{
+    display:flex;
+    flex-direction:column;
+}
+
+aside{
+    flex:1;/*Faz com que o aside ocupe menos espaço*/
+    background:lightgreen;
+    padding:20px;
+}
+footer{
+    background:yellow;
+    padding:40px;
+    text-align:center;
+}
